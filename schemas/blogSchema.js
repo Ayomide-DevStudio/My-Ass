@@ -20,4 +20,9 @@ const blogSchema  =  new mongoose.Schema({
 
 const blogDetails =  mongoose.model('blog', blogSchema)
 
+
+
+
+
+
 module.exports = blogDetails
